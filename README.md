@@ -135,13 +135,12 @@ The `_measures` table was used to keep DAX measures organized separately from th
 
 ### Data Model
 
-![Power BI Data Model](screenshots/data-model.png)
+![Power BI Data Model](https://github.com/gunasampath-analyst/powerbi-data-modeling-project/blob/194e5ed3cbd8d0e6735ca70d558b2e490f2d42bb/Data%20Modeling.png)
 
 ### Power Query
 
-![Power Query Transformations](screenshots/power-query.png)
+![Power Query Transformations](https://github.com/gunasampath-analyst/powerbi-data-modeling-project/blob/194e5ed3cbd8d0e6735ca70d558b2e490f2d42bb/Power%20Query%20transformation.png)
 
-> Add these screenshots after uploading them to the `screenshots` folder.
 
 ---
 
