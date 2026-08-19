@@ -131,13 +131,6 @@ The `_measures` table was used to keep DAX measures organized separately from th
 
 ---
 
-## Project Structure
-
-```tex
-```
-
----
-
 ## Screenshots
 
 ### Data Model
